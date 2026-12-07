@@ -2,12 +2,12 @@
 
 Solutions Architect at Livefront, embedded on Lifetime Fitness. I work on the parts around the model: agent harnesses, memory systems, MCP servers, and the browsers and data plumbing agents run on.
 
-Most of the repos here are forks I run in production and patch locally. Self-hosting is how I test ideas before they reach client work, so the fork is the honest unit. The merged work lives upstream:
+Most of the repos on this page are forks I run in production and patch locally; the pinned forks each carry commits ahead of their upstream. The merged work lives upstream:
 
-- **[open-gsd/gsd-core PR #4165](https://github.com/open-gsd/gsd-core/pull/4165)** — merged fix for a YAML float collision on decimal phase ids. I filed the underlying bug too ([issue #4053](https://github.com/open-gsd/gsd-core/issues/4053)).
-- Upstream PRs to **[topoteretes/cognee-integrations](https://github.com/topoteretes/cognee-integrations)** — recall defaults and graph-context recall for Hermes.
+- [open-gsd/gsd-core PR #4165](https://github.com/open-gsd/gsd-core/pull/4165): a merged fix for a YAML float collision on decimal phase ids. I filed the underlying bug too ([issue #4053](https://github.com/open-gsd/gsd-core/issues/4053)).
+- Upstream PRs to [topoteretes/cognee-integrations](https://github.com/topoteretes/cognee-integrations) for recall defaults and graph-context recall in Hermes.
 
-Things I run and maintain day to day:
+What I run and patch day to day:
 
 | Repo | What it does |
 |---|---|
